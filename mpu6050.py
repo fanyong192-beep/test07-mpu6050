@@ -165,4 +165,4 @@ class MPU6050:
         accel = self.read_accel()
         gyro = self.read_gyro()
         temp = self.read_temp()
-        return accel_raw, accel, gyro, temp
+        return accel, accel_raw, gyro, temp

@@ -76,12 +76,12 @@ def main():
             
             # 可选：打印详细数据到默认串口用于调试
             # 取消注释以下行以查看详细输出
-            print("运动加速度: X:{:.3f}g, Y:{:.3f}g, Z:{:.3f}g".format(motion_accel[0], motion_accel[1], motion_accel[2]))
-            print("原始加速度: X:{:.3f}g, Y:{:.3f}g, Z:{:.3f}g".format(raw_accel[0], raw_accel[1], raw_accel[2]))
-            print("陀螺仪: X:{:.2f}°/s, Y:{:.2f}°/s, Z:{:.2f}°/s".format(gyro[0], gyro[1], gyro[2]))
-            print("温度: {:.1f}°C".format(temp))
-            print("UART1 输出: " + data_str)
-            print("-" * 50)
+            # print("运动加速度: X:{:.3f}g, Y:{:.3f}g, Z:{:.3f}g".format(motion_accel[0], motion_accel[1], motion_accel[2]))
+            # print("原始加速度: X:{:.3f}g, Y:{:.3f}g, Z:{:.3f}g".format(raw_accel[0], raw_accel[1], raw_accel[2]))
+            # print("陀螺仪: X:{:.2f}°/s, Y:{:.2f}°/s, Z:{:.2f}°/s".format(gyro[0], gyro[1], gyro[2]))
+            # print("温度: {:.1f}°C".format(temp))
+            # print("UART1 输出: " + data_str)
+            # print("-" * 50)
             
             # 短延迟以获得稳定读数
             time.sleep(0.01)
